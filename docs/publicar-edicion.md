@@ -41,6 +41,23 @@ Esta edición se prepara mediante `ediciones/cv-002.md` y su entrada en `edicion
 
 **Importante:** el catálogo web aún debe configurarse para CV002; registrar esta publicación en la biblioteca no crea automáticamente el botón de descarga en `casavillalba.com`.
 
+## Tercera publicación: cv-003 — Sobre la brevedad de la vida
+
+La ficha `ediciones/cv-003.md` y su entrada en `ediciones/catalogo.json` permiten que la acción **Preparar ediciones** cree un borrador del Release `cv-003` al incorporar los cambios a `main`. La acción no adjunta archivos ni publica el Release.
+
+1. En [Releases](https://github.com/Casa-Villalba/casavillalba-library/releases), abre el borrador **Sobre la brevedad de la vida — Séneca**.
+2. Adjunta los archivos revisados con los nombres exactos indicados abajo. No los subas mediante commits al repositorio.
+3. Comprueba el EPUB con EPUBCheck y en una aplicación de lectura; revisa también el PDF, la cubierta, los créditos y la versión editorial de ambos archivos.
+4. Revisa las notas, conserva únicamente los formatos correspondientes a los adjuntos y pulsa **Publish release** cuando estén aprobados.
+5. Comprueba los enlaces sin iniciar sesión. Activa por separado los formatos publicados en la ficha web de CV003.
+
+| Formato | Archivo | URL pública después de publicar y adjuntar el archivo |
+| --- | --- | --- |
+| EPUB | `sobre-la-brevedad-de-la-vida.epub` | `https://github.com/Casa-Villalba/casavillalba-library/releases/download/cv-003/sobre-la-brevedad-de-la-vida.epub` |
+| PDF | `sobre-la-brevedad-de-la-vida.pdf` | `https://github.com/Casa-Villalba/casavillalba-library/releases/download/cv-003/sobre-la-brevedad-de-la-vida.pdf` |
+
+La ficha web existente es [Sobre la brevedad de la vida](https://casavillalba.com/libros/sobre-la-brevedad-de-la-vida-seneca). En el catálogo de la web, los identificadores de formato serán `cv-003-epub` y `cv-003-pdf`. No se deben marcar como disponibles hasta verificar cada descarga.
+
 ## Habilitar la descarga en Casa Villalba
 
 En `despegaa-com/casavillalba`, abre `src/shared/data/book.data.ts`. Para CV001 existen las entradas `cv-001-epub` y `cv-001-pdf`. Para CV002 tendrás que incorporar `cv-002-epub` (y, más adelante, `cv-002-pdf`) con su correspondiente `descargaUrl`.
@@ -59,7 +76,7 @@ Si el borrador no aparece, consulta el resultado de esa acción. También puedes
 
 ## Añadir otro libro
 
-1. Crea sus notas en `ediciones/cv-002.md`, con título, autor, identificador, enlace a su ficha y los datos confirmados de la edición.
+1. Crea sus notas en `ediciones/cv-XXX.md` (sustituye `XXX` por su número editorial), con título, autor, identificador, enlace a su ficha y los datos confirmados de la edición.
 2. Añade su entrada a `ediciones/catalogo.json` siguiendo el ejemplo de `cv-001`. Hazlo cuando vayas a preparar esa publicación; no hace falta crear Releases para todo el catálogo futuro.
 3. Incorpora el cambio a `main`. La acción creará el borrador pendiente.
 4. Adjunta y revisa los archivos finales, publica el Release y activa los formatos correspondientes en la web.
