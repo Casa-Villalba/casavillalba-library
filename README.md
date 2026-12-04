@@ -6,7 +6,7 @@ Este repositorio funciona como biblioteca de archivos para las publicaciones dig
 
 El código del sitio web de Casa Villalba se mantiene en un repositorio independiente.
 
-**Para preparar y publicar un EPUB o PDF:** consulta la [guía de publicación](docs/publicar-edicion.md). Las fichas preparadas son **cv-001 — Selección poética**, de Sor Juana Inés de la Cruz, y **cv-002 — La metamorfosis**, de Franz Kafka.
+**Para preparar y publicar un EPUB o PDF:** consulta la [guía de publicación](docs/publicar-edicion.md). Las fichas preparadas son **cv-001 — Selección poética**, de Sor Juana Inés de la Cruz, **cv-002 — La metamorfosis**, de Franz Kafka, y **cv-003 — Sobre la brevedad de la vida**, de Séneca.
 
 ## Casa Villalba Editorial
 
@@ -34,6 +34,7 @@ casavillalba-library/
 ├── ediciones/catalogo.json
 ├── ediciones/cv-001.md
 ├── ediciones/cv-002.md
+├── ediciones/cv-003.md
 ├── scripts/preparar-ediciones.py
 └── .github/workflows/preparar-ediciones.yml
 ```
@@ -80,6 +81,7 @@ Fichas editoriales preparadas:
 
 - [cv-001 · Selección poética — Sor Juana Inés de la Cruz](ediciones/cv-001.md)
 - [cv-002 · La metamorfosis — Franz Kafka](ediciones/cv-002.md)
+- [cv-003 · Sobre la brevedad de la vida — Séneca](ediciones/cv-003.md)
 
 La presencia de una ficha en el catálogo no significa que el Release esté publicado ni que sus archivos estén disponibles.
 
